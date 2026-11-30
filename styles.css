@@ -247,7 +247,8 @@ p { margin: 0 0 1rem; color: var(--ink-muted); }
 
 /* Mobile Hamburger Toggle */
 .menu-toggle {
-  display: none;
+  /*display: none;*/
+   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: 5px;
@@ -349,7 +350,7 @@ p { margin: 0 0 1rem; color: var(--ink-muted); }
   .dropdown-trigger {
     width: 100%;
     justify-content: space-between;
-    padding:9.9rem 5.5rem;
+    padding: 0.9rem 0.5rem;
     font-size: 1.1rem;
     border-bottom: 1px solid var(--border);
   }
