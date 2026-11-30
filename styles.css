@@ -376,7 +376,7 @@ p { margin: 0 0 1rem; color: var(--ink-muted); }
     margin-top: 1.25rem;
     text-align: center;
     justify-content: center;
-    padding: 10.95rem 11.25rem;
+    padding: 0.95rem 1.25rem;
     border-bottom: 0;
   }
 }
