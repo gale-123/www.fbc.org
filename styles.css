@@ -349,7 +349,7 @@ p { margin: 0 0 1rem; color: var(--ink-muted); }
   .dropdown-trigger {
     width: 100%;
     justify-content: space-between;
-    padding: 0.9rem 0.5rem;
+    padding:9.9rem 5.5rem;
     font-size: 1.1rem;
     border-bottom: 1px solid var(--border);
   }
@@ -372,10 +372,10 @@ p { margin: 0 0 1rem; color: var(--ink-muted); }
     font-size: 1rem;
   }
   .site-nav .nav-cta {
-    margin-top: 42.25rem;
+    margin-top: 1.25rem;
     text-align: center;
     justify-content: center;
-    padding: 0.95rem 7.25rem;
+    padding: 0.95rem 1.25rem;
     border-bottom: 0;
   }
 }
