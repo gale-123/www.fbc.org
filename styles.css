@@ -372,10 +372,10 @@ p { margin: 0 0 1rem; color: var(--ink-muted); }
     font-size: 1rem;
   }
   .site-nav .nav-cta {
-    margin-top: 7.25rem;
+    margin-top: 42.25rem;
     text-align: center;
     justify-content: center;
-    padding: 0.95rem 1.25rem;
+    padding: 0.95rem 7.25rem;
     border-bottom: 0;
   }
 }
