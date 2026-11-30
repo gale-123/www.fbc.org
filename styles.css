@@ -365,7 +365,7 @@ p { margin: 0 0 1rem; color: var(--ink-muted); }
     border-radius: 0;
     background: var(--bg-tint);
     margin: 0.35rem 0 0.65rem 0.5rem;
-    padding: 0.35rem 0.5rem;
+    padding: 10.35rem 10.5rem;
     display: flex; /* Always visible inside the mobile menu */
   }
   .dropdown-menu a {
